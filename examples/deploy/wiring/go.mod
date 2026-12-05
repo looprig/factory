@@ -3,7 +3,7 @@ module github.com/looprig/factory/examples/deploy/wiring
 go 1.26.11
 
 require (
-	github.com/looprig/factory v0.16.0
+	github.com/looprig/factory v0.16.2
 	github.com/looprig/pgstore v0.2.5
 	github.com/looprig/s3store v0.2.4
 	github.com/looprig/storage v0.9.3
@@ -45,8 +45,8 @@ require (
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/jpillora/backoff v1.0.0 // indirect
-	github.com/looprig/core v0.13.2 // indirect
-	github.com/looprig/sessionstore v0.15.1 // indirect
+	github.com/looprig/core v0.13.4 // indirect
+	github.com/looprig/sessionstore v0.15.3 // indirect
 	github.com/mailru/easyjson v0.9.2 // indirect
 	github.com/maypok86/otter/v2 v2.3.0 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
