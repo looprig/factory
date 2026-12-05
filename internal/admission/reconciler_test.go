@@ -2484,9 +2484,9 @@ func TestTheConstantScanReportsWhatItCannotRead(t *testing.T) {
 // directory, and a derived subject read from the wrong one is a guard that
 // looks derived and is not. internal/placement pins core the same way and for
 // the same reason.
-// Rechecked at v0.15.1: the Go sources, inbox states, error vocabulary and
+// Rechecked at v0.15.3 (patches since v0.15.1 are pin and baseline only): the Go sources, inbox states, error vocabulary and
 // deadline/claim rules are unchanged from v0.15.0.
-const pinnedSessionstoreVersion = "v0.15.1"
+const pinnedSessionstoreVersion = "v0.15.3"
 
 const pinnedSessionstoreModule = "github.com/looprig/sessionstore"
 

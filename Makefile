@@ -7,8 +7,8 @@ GOFILES = GOWORK=off go run ./internal/modfiles/cmd/modfiles -root .
 
 # GOTOOLCHAIN selects the compiler for `go` commands, not a standalone
 # `gofmt` found on PATH. Resolve the formatter from the pinned toolchain so
-# fmt and fmt-check enforce the module's Go 1.26.9 baseline.
-GOFMT := $(shell GOWORK=off GOTOOLCHAIN=go1.26.9 go env GOROOT)/bin/gofmt
+# fmt and fmt-check enforce the module's Go 1.26.11 baseline.
+GOFMT := $(shell GOWORK=off GOTOOLCHAIN=go1.26.11 go env GOROOT)/bin/gofmt
 
 # PIPEFAIL is stated in each piping recipe rather than inherited from
 # .SHELLFLAGS above, and that is not belt-and-braces: .SHELLFLAGS arrived in GNU

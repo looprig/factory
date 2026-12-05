@@ -323,8 +323,8 @@ func TestAnUnknownDurableStateIsAFaultRatherThanAnAcceptance(t *testing.T) {
 // moves.
 const (
 	pinnedSessionstoreModule = "github.com/looprig/sessionstore"
-	// Rechecked at v0.15.1: errors.go and both vocabularies are unchanged.
-	pinnedSessionstoreVersion = "v0.15.1"
+	// Rechecked at v0.15.3 (patches since v0.15.1 are pin and baseline only): errors.go and both vocabularies are unchanged.
+	pinnedSessionstoreVersion = "v0.15.3"
 
 	pinnedCatalogErrorCodes  = 14
 	pinnedKeyspaceErrorCodes = 10

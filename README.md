@@ -881,7 +881,7 @@ flight.
 
 ## Development
 
-The Go baseline is 1.26.9. Verify standalone, with no workspace masking:
+The Go baseline is 1.26.11. Verify standalone, with no workspace masking:
 
 ```sh
 GOWORK=off go test ./...
